@@ -14,5 +14,3 @@ This organization holds the code we use to do that. Much of it is internal, but 
 **New to the cluster?** Start with [gpu-cluster-recipes](https://github.com/JaneliaHPC/gpu-cluster-recipes).
 
 **Looking for Janelia's scientific software?** See [JaneliaSciComp](https://github.com/JaneliaSciComp).
-
-*Our repositories were previously at [JaneliaScientificComputingSystems](https://github.com/JaneliaScientificComputingSystems).*
